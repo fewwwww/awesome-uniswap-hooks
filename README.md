@@ -143,6 +143,7 @@ _A collection of hooks from Uniswap and community developers._
 - [PureFi Verifier Hook](https://github.com/purefiprotocol/purefi-verifier-hook): A compliance-focused hook ensuring that all transactions meet specified compliance criteria.
 - [Orbital Hook](https://github.com/Dhruv-2003/ethglobal-buenos-aires-25): A Uniswap V4 Hook implementing a custom spherical AMM curve for efficient stable asset swaps.
 - [SafeSwap](https://github.com/zontak/SafeSwap): Anti-rug and anti-whale protection hook with sell rate limiting, cooldowns, progressive fees (0.3%-5%), and launch protection mode. Immutable config per pool. Live on Arbitrum One.
+- [LiquidityShield v4](https://github.com/LiquidityShield-Labs/liquidityshield-v4-hook) — Non-custodial, EIP-712 bounded dynamic fee hook (`0x00C4`) for atomic LVR suppression (`99.638%` L2 toxic basis contraction), backed by 348 passing Foundry suites (`INV-01`..`INV-05`) and 5 peer-verifiable monographs ([Research](https://liquidityshield.io/research/)).
 
 ### From Hackathon
 
