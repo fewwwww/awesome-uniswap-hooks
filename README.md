@@ -143,6 +143,7 @@ _A collection of hooks from Uniswap and community developers._
 - [PureFi Verifier Hook](https://github.com/purefiprotocol/purefi-verifier-hook): A compliance-focused hook ensuring that all transactions meet specified compliance criteria.
 - [Orbital Hook](https://github.com/Dhruv-2003/ethglobal-buenos-aires-25): A Uniswap V4 Hook implementing a custom spherical AMM curve for efficient stable asset swaps.
 - [SafeSwap](https://github.com/zontak/SafeSwap): Anti-rug and anti-whale protection hook with sell rate limiting, cooldowns, progressive fees (0.3%-5%), and launch protection mode. Immutable config per pool. Live on Arbitrum One.
+- [On Curb Market Hours Hook](https://oncurb.fun/hook): Launchpad hook where every pool trades on its own schedule (always open, weekly hours, one session or a random bell), with an opening fee capped at 50% that decays to the 1% base, an optional after-hours close, halts and opening auctions. Launch liquidity is locked forever; no owner, not upgradeable, source verified on the explorer. Live on Robinhood Chain.
 
 ### From Hackathon
 
