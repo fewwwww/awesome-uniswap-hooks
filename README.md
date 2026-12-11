@@ -88,6 +88,7 @@ _A collection of hooks from Uniswap and community developers._
 - [Clanker](https://www.clanker.world/): Meme coin launchpad that uses hooks for protocol fee management and MEV module integration.
 - [Ohara](https://ohara.ai/): Vibe-coded app and token launchpad that utilizes hooks.
 - [Pubhouse](https://www.pubhouse.xyz/): Prediction token market platform where user can create and trade any belief or prediction.
+- [goton](https://goton.fun/): Fixed-supply token launchpad on Robinhood Chain, Arc and Elysium. goton uses a [Uniswap v4 hook](https://github.com/Goton-Labs/launchpad/blob/main/contracts/src/core/GotonV4Hook.sol) for a creator tax fixed at launch (0-10%), launch anti-snipe protection and fee splitting, with pool liquidity permanently locked.
 
 ### From Uniswap
 
