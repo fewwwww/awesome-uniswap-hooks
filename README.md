@@ -88,6 +88,7 @@ _A collection of hooks from Uniswap and community developers._
 - [Clanker](https://www.clanker.world/): Meme coin launchpad that uses hooks for protocol fee management and MEV module integration.
 - [Ohara](https://ohara.ai/): Vibe-coded app and token launchpad that utilizes hooks.
 - [Pubhouse](https://www.pubhouse.xyz/): Prediction token market platform where user can create and trade any belief or prediction.
+- [MAXXING](https://maxxing.ad): Token launchpad where every coin trades from its first block in one locked Uniswap v4 position; its hook takes the platform fee and the creator's 0–3% fee (to holders, payout wallets or a social account) inside each swap. [Source](https://github.com/maxxingdotad/maxxing-contracts)
 
 ### From Uniswap
 
